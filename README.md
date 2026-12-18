@@ -1,78 +1,106 @@
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=MOHAMED%20SUHAIL%20S&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=%E2%80%A2%20Design%20%E2%80%A2%20Motion%20%E2%80%A2%20AI%20Video%20%E2%80%A2&descSize=18&descAlignY=68&stroke=FF6B57&strokeWidth=2" width="100%"/>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b0b14,35:FF6B57,70:8B5CF6,100:3B82F6&height=260&section=header&text=Mohamed%20Suhail%20S&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Design%20that%20moves.&descSize=22&descAlignY=60" width="100%"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3200&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&height=50&lines=I+design+things+that+make+people+pause.;UI%2FUX+%C2%B7+Graphics+%C2%B7+Motion+%C2%B7+AI+Video;Computer+Science+brain.+Designer+heart.;Let's+create+something+worth+stopping+for." alt="Tagline"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=FF6B57&center=true&vCenter=true&width=720&height=45&lines=UI%2FUX+Designer;Graphic+Designer;AI+Video+Creator;Motion+%26+Digital+Content;Open+to+work+%F0%9F%9A%80" alt="Roles"/>
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00E676?style=for-the-badge&labelColor=0f0c29"/>
+  <img src="https://img.shields.io/badge/BASED%20IN-CHENNAI%2C%20INDIA-FF6B57?style=for-the-badge&labelColor=0f0c29"/>
 </p>
 
 <p align="center">
-  <a href="https://mohamedsuhail493.github.io/myportfolio/"><img src="https://img.shields.io/badge/🚀%20EXPLORE%20MY%20PORTFOLIO-FF6B57?style=for-the-badge&labelColor=0b0b14"/></a>
-  <a href="https://www.linkedin.com/in/YOUR-USERNAME"><img src="https://img.shields.io/badge/💼%20LINKEDIN-0A66C2?style=for-the-badge&labelColor=0b0b14"/></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/✉️%20EMAIL-34D399?style=for-the-badge&labelColor=0b0b14"/></a>
+  <a href="https://mohamedsuhail493.github.io/myportfolio/"><img src="https://img.shields.io/badge/▶%20WATCH%20THE%20PORTFOLIO-8B5CF6?style=for-the-badge&labelColor=0f0c29"/></a>
+  <a href="https://www.linkedin.com/in/YOUR-USERNAME"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29"/></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0c29"/></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/UI%2FUX-FF6B57?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Motion%20Graphics-60A5FA?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AI%20Video-34D399?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Copywriting-A855F7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Digital%20Marketing-FBBF24?style=flat-square&logoColor=black"/>
-</p>
+---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## ⏱️ You'll give this about three seconds. Let me use them well.
+<h2 align="center">🎬 THE 3-SECOND PITCH</h2>
 
 <table align="center">
 <tr>
-<td align="center" width="33%"><h3>01 · LOOK 👀</h3>Bold visuals and AI video earn attention.</td>
-<td align="center" width="33%"><h3>02 · UNDERSTAND 🧠</h3>Wireframes and user-focused design keep it clear.</td>
-<td align="center" width="33%"><h3>03 · FEEL 💖</h3>Motion and words make it memorable.</td>
+<td align="center" width="33%">
+
+### 👀 LOOK
+**Strong visuals** and AI video earn the first glance.
+
+</td>
+<td align="center" width="33%">
+
+### 🧠 UNDERSTAND
+**Clear UI/UX** makes the message effortless.
+
+</td>
+<td align="center" width="33%">
+
+### 💖 FEEL
+**Motion and words** turn a glance into a memory.
+
+</td>
 </tr>
 </table>
 
-## ✨ About me
+---
 
-I'm a **Computer Science Engineering graduate** who is as curious about how things work as how they look.
-I design in Figma, bring ideas to life with motion and AI video, and build them into responsive web pages with HTML, CSS and JavaScript.
+<h2 align="center">👤 ABOUT</h2>
 
-Currently at **ifelse Techsmart Solutions**, working on real projects and content creation.
+<p align="center">
+I'm a <b>Computer Science Engineering graduate</b> who is as curious about how things work as how they look.<br>
+I can shape an idea, design it in Figma, set it in motion and build it for the web.
+</p>
 
-> *AI expands what I can explore. My judgement decides what deserves to stay.*
+<p align="center"><i>"AI expands what I can explore. My judgement decides what deserves to stay."</i></p>
 
-## 🎯 What I do
+---
+
+<h2 align="center">📡 CURRENTLY</h2>
 
 <table align="center">
 <tr>
-<td align="center" width="25%">🎨<br><b>UI/UX Design</b><br><sub>Wireframes · Prototypes</sub></td>
-<td align="center" width="25%">🖼️<br><b>Graphic Design</b><br><sub>Social media · Creatives</sub></td>
-<td align="center" width="25%">🎬<br><b>Motion & AI Video</b><br><sub>Scripts · Generation · Editing</sub></td>
-<td align="center" width="25%">💻<br><b>Front-End</b><br><sub>HTML · CSS · JavaScript</sub></td>
+<td>🏢 <b>Working at</b></td><td>ifelse Techsmart Solutions</td>
+</tr>
+<tr>
+<td>🎨 <b>Designing</b></td><td>Interfaces, social graphics and brand content</td>
+</tr>
+<tr>
+<td>🎞️ <b>Creating</b></td><td>Motion graphics and AI-generated videos</td>
+</tr>
+<tr>
+<td>📚 <b>Learning</b></td><td>Better storytelling, faster workflows, sharper details</td>
+</tr>
+<tr>
+<td>🤝 <b>Looking for</b></td><td>A team that welcomes bold ideas</td>
 </tr>
 </table>
 
-## 🛠️ Toolkit
+---
+
+<h2 align="center">⚡ SKILLS</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,html,css,js,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=figma,html,css,js,git,github,vscode&theme=dark"/>
 </p>
-
-## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamedsuhail493&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0b14&title_color=FF6B57&icon_color=8B5CF6"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedsuhail493&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0b14&title_color=FF6B57"/>
+  <img src="https://img.shields.io/badge/UI%2FUX%20Design-FF6B57?style=for-the-badge&labelColor=0f0c29"/>
+  <img src="https://img.shields.io/badge/Graphic%20Design-8B5CF6?style=for-the-badge&labelColor=0f0c29"/>
+  <img src="https://img.shields.io/badge/Motion%20Graphics-00B8D4?style=for-the-badge&labelColor=0f0c29"/>
+  <br>
+  <img src="https://img.shields.io/badge/AI%20Video-00E676?style=for-the-badge&labelColor=0f0c29"/>
+  <img src="https://img.shields.io/badge/Copywriting-FFC107?style=for-the-badge&labelColor=0f0c29&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Digital%20Marketing-F06292?style=for-the-badge&labelColor=0f0c29"/>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+---
 
-## 🔭 Explore the portfolio
+<h2 align="center">🚀 READY TO WATCH THE FULL STORY?</h2>
 
 <p align="center">
-  <a href="https://mohamedsuhail493.github.io/myportfolio/"><img src="https://img.shields.io/badge/👉%20See%20the%20full%20scroll-FF6B57?style=for-the-badge&labelColor=0b0b14"/></a>
+  <a href="https://mohamedsuhail493.github.io/myportfolio/">
+    <img src="https://img.shields.io/badge/👉%20OPEN%20THE%20PORTFOLIO-FF6B57?style=for-the-badge&labelColor=0f0c29"/>
+  </a>
 </p>
-<p align="center"><sub>Home · About · Work · Experience · Education · Contact</sub></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B57,50:8B5CF6,100:3B82F6&height=130&section=footer&text=Let's%20create%20something%20worth%20stopping%20for.&fontSize=20&fontColor=ffffff&fontAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer&text=Thanks%20for%20stopping%20by.%20%F0%9F%A4%9D&fontSize=22&fontColor=ffffff&fontAlignY=65" width="100%"/>
